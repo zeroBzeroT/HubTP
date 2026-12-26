@@ -1,7 +1,7 @@
 plugins {
     id 'java-library'
     id 'io.github.goooler.shadow' version '8.1.8'
-    id 'xyz.jpenilla.run-paper' version '3.0.2'
+    id 'xyz.jpenilla.run-paper' version '3.2.0'
 }
 
 group = 'lol.hub'
@@ -48,7 +48,7 @@ dependencies {
     shadow group: 'com.tcoded', name: 'FoliaLib', version: "0.5.1"
 
     // Other dependencies
-    shadow 'org.bstats:bstats-bukkit:3.1.0'
+    shadow 'org.bstats:bstats-bukkit:3.2.1'
 }
 
 java {
