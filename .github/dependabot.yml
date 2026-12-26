@@ -13,6 +13,10 @@ updates:
         patterns:
           - "*"
     ignore:
+      - dependency-name: "io.papermc.paper:*"
+      - dependency-name: "com.tcoded:FoliaLib"
+      - dependency-name: "xyz.jpenilla.run-*"
+      - dependency-name: "xyz.jpenilla:run-*"
       - dependency-name: "*"
         update-types:
           - "version-update:semver-major"
